@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Order Builder</title>
+  <link rel="stylesheet" href="assets/style.css" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">☕ BrewCraft</a>
+
+      <button class="menu-btn" id="menuBtn">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Customize</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+
+        <li>
+          <button class="nav-btn">Order Now</button>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <h1>Brew Your <span>Perfect</span> Coffee</h1>
+      <p>
+        Freshly brewed and fully customizable. Create your perfect cup
+        in just a few clicks.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="primary-btn">Start Building</button>
+        <button class="secondary-btn">View Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app">
+    <div class="app-manu">
+      <section class="panel" aria-label="Order options">
+
+        <button id="menu-button">☰ Customize Order</button>
+
+        <div id="panel-content">
+
+          <div class="option-group ">
+            <h2>Drink</h2>
+            <div class="radio-group">
+              <label><input type="radio" name="drink" value="espresso" checked /> Espresso</label>
+              <label><input type="radio" name="drink" value="latte" /> Latte</label>
+              <label><input type="radio" name="drink" value="cappuccino" /> Cappuccino</label>
+              <label><input type="radio" name="drink" value="matcha" /> Matcha</label>
+              <label><input type="radio" name="drink" value="chai" /> Chai</label>
+            </div>
+          </div>
+
+          <div class="option-group">
+            <h2>Size</h2>
+            <div class="radio-group">
+              <label><input type="radio" name="size" value="small" /> Small</label>
+              <label><input type="radio" name="size" value="medium" checked /> Medium</label>
+              <label><input type="radio" name="size" value="large" /> Large</label>
+            </div>
+          </div>
+
+          <div class="option-group">
+            <h2>Milk</h2>
+            <div class="radio-group">
+              <label><input type="radio" name="milk" value="regular" checked /> Regular</label>
+              <label><input type="radio" name="milk" value="oat" /> Oat</label>
+              <label><input type="radio" name="milk" value="almond" /> Almond</label>
+              <label><input type="radio" name="milk" value="soy" /> Soy</label>
+              <label><input type="radio" name="milk" value="none" /> No Milk</label>
+            </div>
+          </div>
+
+          <div class="option-group">
+            <h2>Extras</h2>
+            <div class="checkbox-group">
+              <label><input type="checkbox" name="extras" value="extrashot" /> Extra Shot</label>
+              <label><input type="checkbox" name="extras" value="vanilla" /> Vanilla Syrup</label>
+              <label><input type="checkbox" name="extras" value="caramel" /> Caramel Syrup</label>
+              <label><input type="checkbox" name="extras" value="whipped" /> Whipped Cream</label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="visual" aria-label="Visual cup and order summary">
+        <div class="cup-scene">
+          <div class="cup" id="cup">
+            <div class="cup-fill"></div>
+            <div class="cup-shine"></div>
+          </div>
+          <div class="cup-base"></div>
+          <div class="cup-handle"></div>
+
+          <div class="badges" id="badges">
+            <span class="badge" id="badge-extrashot" aria-label="Extra shot">＋</span>
+            <span class="badge" id="badge-vanilla" aria-label="Vanilla syrup">〜</span>
+            <span class="badge" id="badge-caramel" aria-label="Caramel syrup">✦</span>
+            <span class="badge" id="badge-whipped" aria-label="Whipped cream">☁</span>
+          </div>
+        </div>
+
+        <div class="summary" id="summary" aria-live="polite"></div>
+
+      <div class="box-img">
+        <img src="images/offer.png" alt="brewcraft">
+      </div>
+      </section>
+      <div>
+        <div class="coffee-slider">
+
+          <!-- <h3>☕ Popular Coffees</h3> -->
+
+          <div class="slider">
+
+            <button class="slide-btn prev">&#10094;</button>
+
+            <div class="slider-wrapper">
+
+              <div class="slides" id="slides">
+
+                <!-- Card 1 -->
+                <div class="coffee-card">
+                  <img src="images/coffee1.jpg" alt="">
+                  <h4>Espresso</h4>
+                  <p>$2.50</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="coffee-card">
+                  <img src="images/coffee2.jpg" alt="">
+                  <h4>Latte</h4>
+                  <p>$3.80</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="coffee-card">
+                  <img src="images/coffee3.jpg" alt="">
+                  <h4>Cappuccino</h4>
+                  <p>$3.60</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="coffee-card">
+                  <img src="images/coffee4.jpg" alt="">
+                  <h4>Mocha</h4>
+                  <p>$4.00</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="coffee-card">
+                  <img src="images/coffee5.jpg" alt="">
+                  <h4>Americano</h4>
+                  <p>$2.90</p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="coffee-card">
+                  <img src="images/coffee1.jpg" alt="">
+                  <h4>Flat White</h4>
+                  <p>$3.50</p>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="coffee-card">
+                  <img src="images/coffee2.jpg" alt="">
+                  <h4>Matcha</h4>
+                  <p>$4.20</p>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="coffee-card">
+                  <img src="images/coffee3.jpg" alt="">
+                  <h4>Cold Brew</h4>
+                  <p>$4.50</p>
+                </div>
+
+                <!-- Card 9 -->
+                <div class="coffee-card">
+                  <img src="images/coffee4.jpg" alt="">
+                  <h4>Macchiato</h4>
+                  <p>$3.70</p>
+                </div>
+
+                <!-- Card 10 -->
+                <div class="coffee-card">
+                  <img src="images/coffee5.jpg" alt="">
+                  <h4>Irish Coffee</h4>
+                  <p>$5.00</p>
+                </div>
+
+                <!-- Card 11 -->
+                <div class="coffee-card">
+                  <img src="images/coffee1.jpg" alt="">
+                  <h4>Affogato</h4>
+                  <p>$4.80</p>
+                </div>
+
+                <!-- Card 12 -->
+                <div class="coffee-card">
+                  <img src="images/coffee2.jpg" alt="">
+                  <h4>Chai Latte</h4>
+                  <p>$3.40</p>
+                </div>
+
+              </div>
+
+            </div>
+
+            <button class="slide-btn next">&#10095;</button>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+
+  <footer class="footer">
+
+    <div class="footer-container">
+
+      <div class="footer-about">
+        <h2>☕ BrewCraft</h2>
+        <p>
+          Freshly brewed coffee made just the way you love it.
+          Customize your perfect cup and enjoy every sip.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">Customize</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </div>
+
+     <div class="footer-contact">
+    <h3>Contact</h3>
+
+    <p>
+        <i class="fa-solid fa-location-dot"></i>
+        Jaipur, Rajasthan
+    </p>
+
+    <p>
+        <i class="fa-solid fa-phone"></i>
+        +91 98765 43210
+    </p>
+
+    <p>
+        <i class="fa-solid fa-envelope"></i>
+        hello@brewcraft.com
+    </p>
+</div>
+
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+
+        <div class="social-icons">
+
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 BrewCraft. All Rights Reserved.
+    </div>
+
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+
+</html>
